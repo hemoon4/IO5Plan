@@ -114,10 +114,10 @@ IO5Plan/
   ├── Exporter/                               # eksport planów do plików
   ├── Utils/                                  # funkcje pomocnicze
   │   ├── Extensions/                         # metody rozszerzające
-  │   └── Helpers/                            # narzędzia ogólne
-  ├── Tests/                                  # testy jednostkowe
+  │   └── Helpers/                            # narzędzia ogólne   
   ├── Examples/                               # przykładowe dane wejściowe i wyjściowe
   │   ├── InputSamples/                       # przykładowe pliki wejściowe
   │   └── OutputSamples/                      # przykładowe wygenerowane plany
   └── Program.cs                              # punkt startowy aplikacji konsolowej
+└── Tests/                                    # testy jednostkowe
 ```
